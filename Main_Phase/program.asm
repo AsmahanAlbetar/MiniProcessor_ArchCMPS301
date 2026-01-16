@@ -1,0 +1,10 @@
+.ORG 0 
+0 
+LDM R0,4 
+LDM R1,6
+LDM R2,3
+PUSH R1
+POP R2 
+ADD R3, R1, R2 
+
+

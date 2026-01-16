@@ -1,0 +1,54 @@
+# =====================
+# VHDL / ModelSim junk
+# =====================
+work/
+*/work/
+@_opt/
+*/@_opt/
+
+*.wlf
+*.cr.mti
+*.mpf_new
+transcript
+_vmake
+_info
+
+*_lib*.qdb
+*_lib*.qpg
+*_lib*.qtl
+*.qdb
+*.qpg
+*.qtl
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
